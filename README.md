@@ -365,6 +365,6 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 ---
 
 <div align="center">
-  <strong>Built with ⚡ by the BARS team</strong><br/>
+  <strong>Built by Md Reajuddin</strong><br/>
   <sub>Fully local. Fully private. Fully yours.</sub>
 </div>
